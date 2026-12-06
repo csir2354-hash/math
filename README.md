@@ -33,3 +33,5 @@ Z3 finite residue obligations: 40 unsat, 1 sat.
 ## 后续研究
 
 [第二篇论文：哪些偏移可以同时成功？](shift-spectrum/README.md) · [18 个偏移的分类与双素数实例](shift-spectrum/cover.md)
+
+[第三篇论文：莫茨金数的四条同余与首次失效的位置](motzkin-blocks/README.md)
