@@ -1,0 +1,20 @@
+; Exact polynomial identity used to convert the split to a product.
+(reset)
+(set-logic QF_NRA)
+(declare-const a Real)
+(declare-const b Real)
+(declare-const y Real)
+(declare-const z Real)
+(assert (not (= (- (* (- (* a y) b) (- (* a z) b)) (* b b))
+                (* a (- (* a y z) (* b (+ y z)))))))
+(check-sat)
+; The three required negative signs for 7,11,231 are inconsistent
+; when the mod-3 character is positive (Tier 3).
+(reset)
+(set-logic QF_UF)
+(declare-const negative7 Bool)
+(declare-const negative11 Bool)
+(assert negative7)
+(assert negative11)
+(assert (xor negative7 negative11))
+(check-sat)

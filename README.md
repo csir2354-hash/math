@@ -29,3 +29,7 @@ Z3 finite residue obligations: 40 unsat, 1 sat.
 ## Research note
 
 *Prescribing the least additive shift for prime-square Egyptian fractions*, 6 December 2026. This AI-assisted research note includes the mathematical argument, the exact counterexample and its verification materials. Released as a preprint for independent review. To rebuild the typeset paper, run `typst compile paper.typ paper.pdf`.
+
+## 后续研究
+
+[第二篇论文：哪些偏移可以同时成功？](shift-spectrum/README.md) · [18 个偏移的分类与双素数实例](shift-spectrum/cover.md)
