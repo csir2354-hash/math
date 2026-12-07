@@ -37,3 +37,5 @@ Z3 finite residue obligations: 40 unsat, 1 sat.
 [第三篇论文：莫茨金数的四条同余与首次失效的位置](motzkin-blocks/README.md)
 
 [第四篇论文：彩色莫茨金路径的余数，第一次在哪一项不同？](weighted-motzkin/README.md)
+
+[第五篇论文：偶数人数排名中相邻差的最大公因数](fubini-differences/README.md)
