@@ -29,3 +29,5 @@ dafny verify Proof.dfy
 本次使用 Dafny 4.11.0 和 Z3 5.5.0，结果为 `136 verified, 0 errors`。要指定求解器，可在第二条命令后添加 `--solver-path /path/to/z3`。论文可用 `typst compile paper.typ paper.pdf` 重新排版。
 
 本稿是供独立复核的研究预印本。OEIS 同一条目中关于素数模数周期的问题已有[另一份形式化证明](https://www.trureturing.org/research/prov249938/)。本稿处理的是 288 的公因数问题，并给出模 20,736 的精确结果；尚未确认这些结论的首创性。
+
+[补充结果：任意阶差分的公因数中有多少个因子 2？](higher-differences.md)
