@@ -39,3 +39,5 @@ Z3 finite residue obligations: 40 unsat, 1 sat.
 [第四篇论文：彩色莫茨金路径的余数，第一次在哪一项不同？](weighted-motzkin/README.md)
 
 [第五篇论文：偶数人数排名中相邻差的最大公因数](fubini-differences/README.md)
+
+[阶乘减法游戏：任意允许集合的胜负与 Grundy 值周期分类（Lean 4）](factorial-game/FactorialGame.lean)
